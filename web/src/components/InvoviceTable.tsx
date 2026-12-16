@@ -1,5 +1,5 @@
 import InvoiceRow from "./InvoiceRow";
-import { Invoice } from "./invoiceType";
+import { Invoice } from "../types/invoiceType";
 
 interface InvoiceTableProps{
     datas: Invoice[]
