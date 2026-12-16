@@ -1,5 +1,5 @@
 import express from "express";
-import InvoiceRouter from "./invoice.routes.ts";
+import InvoiceRouter from "./routes/invoice.routes.ts";
 import {join} from 'node:path';
 import {existsSync} from 'node:fs';
 
